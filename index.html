@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Easy-Peasy.AI | Extração de Dados</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="hero-card">
+        <p class="badge">Automação de documentos</p>
+        <h1>Extrair dados com Easy-Peasy.AI</h1>
+        <p class="subtitle">
+          CSV, Excel, XML, DOC, DOCX, PDF e TXT. Nossa integração com a
+          Easy-Peasy.AI Bot API analisa seus documentos e extrai gastos
+          automaticamente.
+        </p>
+
+        <div class="actions">
+          <label for="fileInput" class="button primary">Selecionar arquivos</label>
+          <input
+            id="fileInput"
+            type="file"
+            multiple
+            accept=".csv,.xls,.xlsx,.xml,.doc,.docx,.pdf,.txt"
+          />
+          <button id="extractBtn" class="button secondary" disabled>
+            Extrair dados
+          </button>
+        </div>
+
+        <ul id="fileList" class="file-list" aria-live="polite"></ul>
+      </section>
+
+      <section class="result-card">
+        <h2>Resumo de gastos extraídos</h2>
+        <p id="emptyState">Envie um ou mais documentos para iniciar.</p>
+        <div id="result" class="result hidden">
+          <div>
+            <span>Total de documentos</span>
+            <strong id="docCount">0</strong>
+          </div>
+          <div>
+            <span>Gastos identificados</span>
+            <strong id="expenseCount">0</strong>
+          </div>
+          <div>
+            <span>Valor estimado</span>
+            <strong id="expenseTotal">R$ 0,00</strong>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <small>Demo para navegador • Easy-Peasy.AI</small>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
